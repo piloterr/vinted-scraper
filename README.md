@@ -721,7 +721,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `city` | string |  |
 | `path` | string |  |
 | `about` | string |  |
-| `email` | object |  |
+| `email` | null |  |
 | `login` | string |  |
 | `photo` | object |  |
 | `photo.id` | integer |  |
@@ -730,9 +730,9 @@ Response shape with placeholder values — field names follow the API reference.
 | `photo.width` | integer |  |
 | `photo.height` | integer |  |
 | `photo.is_hidden` | boolean |  |
-| `photo.temp_uuid` | object |  |
+| `photo.temp_uuid` | null |  |
 | `photo.thumbnails[]` | object[] |  |
-| `photo.orientation` | object |  |
+| `photo.orientation` | null |  |
 | `photo.full_size_url` | string |  |
 | `photo.is_suspicious` | boolean |  |
 | `photo.dominant_color` | string |  |
@@ -740,8 +740,8 @@ Response shape with placeholder values — field names follow the API reference.
 | `photo.dominant_color_opaque` | string |  |
 | `locale` | string |  |
 | `anon_id` | string |  |
-| `city_id` | object |  |
-| `birthday` | object |  |
+| `city_id` | null |  |
+| `birthday` | null |  |
 
 ## Code examples in other languages
 
