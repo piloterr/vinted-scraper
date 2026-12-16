@@ -16,9 +16,9 @@ Use it for listing monitoring, price benchmarks, stock sourcing or market analyt
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Vinted Item API](#vinted-item-api) | `/v2/vinted/item` | 1 | Fetch a Vinted listing by item URL or numeric ID. Parses the public item page (Next.js payload), returns a normalized snake_case object with photos, attributes, shipping, pricing, and optional seller profile. |
-| [Vinted Search API](#vinted-search-api) | `/v2/vinted/search` | 1 | Search Vinted second-hand listings by keyword or catalog URL across vinted.fr, vinted.com and other domains. Returns results and pagination. |
-| [Vinted User Info API](#vinted-user-info-api) | `/v2/vinted/user/info` | 1 | Retrieve public Vinted seller profile by member URL or user ID. Returns the raw `/api/v2/users/{id}` object |
+| [Vinted Item API](#vinted-item-api) | `/v2/vinted/item` | 100 | Fetch a Vinted listing by item URL or numeric ID. Parses the public item page (Next.js payload), returns a normalized snake_case object with photos, attributes, shipping, pricing, and optional seller profile. |
+| [Vinted Search API](#vinted-search-api) | `/v2/vinted/search` | 100 | Search Vinted second-hand listings by keyword or catalog URL across vinted.fr, vinted.com and other domains. Returns results and pagination. |
+| [Vinted User Info API](#vinted-user-info-api) | `/v2/vinted/user/info` | 100 | Retrieve public Vinted seller profile by member URL or user ID. Returns the raw `/api/v2/users/{id}` object |
 
 ## Table of contents
 
@@ -52,7 +52,7 @@ pip install requests        # Python
 
 Fetch a Vinted listing by item URL or numeric ID. Parses the public item page (Next.js payload), returns a normalized snake_case object with photos, attributes, shipping, pricing, and optional seller profile.
 
-`GET | POST https://api.piloterr.com/v2/vinted/item` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vinted/item` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -401,7 +401,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search Vinted second-hand listings by keyword or catalog URL across vinted.fr, vinted.com and other domains. Returns results and pagination.
 
-`GET | POST https://api.piloterr.com/v2/vinted/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vinted/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -545,7 +545,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Retrieve public Vinted seller profile by member URL or user ID. Returns the raw `/api/v2/users/{id}` object: login, photo, feedback stats, followers, verification, bundle discounts, and listing counts.
 
-`GET | POST https://api.piloterr.com/v2/vinted/user/info` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/vinted/user/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -785,7 +785,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/vinted/item` **1**, `/v2/vinted/search` **1**, `/v2/vinted/user/info` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/vinted/item` **100**, `/v2/vinted/search` **100**, `/v2/vinted/user/info` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Vinted API return?
 
