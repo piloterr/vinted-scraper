@@ -8,17 +8,17 @@
 
 The **Piloterr Vinted Scraper API** lets you extract public data from Vinted as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Vinted Item API** — Fetch a Vinted listing by item URL or numeric ID.
+- **Vinted Item API** — Vinted item API: get a listing by item URL or numeric ID, with photos, attributes, shipping, price and an optional seller profile.
 - **Vinted Search API** — Search Vinted second-hand listings by keyword or catalog URL across vinted.fr, vinted.com and other domains.
-- **Vinted User Info API** — Retrieve public Vinted seller profile by member URL or user ID.
+- **Vinted User Info API** — Vinted user API: public seller profile by URL or user ID, with login, photo, feedback, followers, verification, bundle discounts and item count.
 
 Use it for listing monitoring, price benchmarks, stock sourcing or market analytics on second-hand and vehicle marketplaces.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Vinted Item API](#vinted-item-api) | `/v2/vinted/item` | 100 | Fetch a Vinted listing by item URL or numeric ID. Parses the public item page (Next.js payload), returns a normalized snake_case object with photos, attributes, shipping, pricing, and optional seller profile. |
+| [Vinted Item API](#vinted-item-api) | `/v2/vinted/item` | 100 | Vinted item API |
 | [Vinted Search API](#vinted-search-api) | `/v2/vinted/search` | 100 | Search Vinted second-hand listings by keyword or catalog URL across vinted.fr, vinted.com and other domains. Returns results and pagination. |
-| [Vinted User Info API](#vinted-user-info-api) | `/v2/vinted/user/info` | 100 | Retrieve public Vinted seller profile by member URL or user ID. Returns the raw `/api/v2/users/{id}` object |
+| [Vinted User Info API](#vinted-user-info-api) | `/v2/vinted/user/info` | 100 | Vinted user API |
 
 ## Table of contents
 
@@ -50,7 +50,7 @@ pip install requests        # Python
 
 ## Vinted Item API
 
-Fetch a Vinted listing by item URL or numeric ID. Parses the public item page (Next.js payload), returns a normalized snake_case object with photos, attributes, shipping, pricing, and optional seller profile.
+Vinted item API: get a listing by item URL or numeric ID, with photos, attributes, shipping, price and an optional seller profile.
 
 `GET | POST https://api.piloterr.com/v2/vinted/item` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -543,7 +543,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Vinted User Info API
 
-Retrieve public Vinted seller profile by member URL or user ID. Returns the raw `/api/v2/users/{id}` object: login, photo, feedback stats, followers, verification, bundle discounts, and listing counts.
+Vinted user API: public seller profile by URL or user ID, with login, photo, feedback, followers, verification, bundle discounts and item count.
 
 `GET | POST https://api.piloterr.com/v2/vinted/user/info` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -772,6 +772,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — Vinted plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
@@ -821,12 +822,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Aqar Scraper API](https://github.com/piloterr/aqar-scraper)
+- [Automobile.tn Scraper API](https://github.com/piloterr/automobiletn-scraper)
+- [Autoplius Scraper API](https://github.com/piloterr/autoplius-scraper)
 - [AutoScout24 Scraper API](https://github.com/piloterr/autoscout24-scraper)
+- [Autotalli Scraper API](https://github.com/piloterr/autotalli-scraper)
 - [Autotrader Scraper API](https://github.com/piloterr/autotrader-scraper)
-- [Bland Scraper API](https://github.com/piloterr/bland-scraper)
-- [Blocket Scraper API](https://github.com/piloterr/blocket-scraper)
-- [Copart Scraper API](https://github.com/piloterr/copart-scraper)
-- [Craigslist Scraper API](https://github.com/piloterr/craigslist-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
