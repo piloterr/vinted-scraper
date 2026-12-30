@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php item.php
 
 $params = http_build_query([
-    'query' => 'https://www.vinted.com/items/9437210920-purple-prom-dress',
+    'query' => 'https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/vinted/item?' . $params);

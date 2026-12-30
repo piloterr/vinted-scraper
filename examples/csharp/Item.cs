@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.vinted.com/items/9437210920-purple-prom-dress");
+    "query=" + Uri.EscapeDataString("https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/vinted/item?" + query);
 var body = await response.Content.ReadAsStringAsync();

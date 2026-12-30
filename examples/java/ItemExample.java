@@ -14,7 +14,7 @@ public class ItemExample {
     }
 
     public static void main(String[] args) throws Exception {
-        String query = "query=" + enc("https://www.vinted.com/items/9437210920-purple-prom-dress");
+        String query = "query=" + enc("https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons");
 
         HttpRequest request = HttpRequest.newBuilder()
             .uri(URI.create("https://api.piloterr.com/v2/vinted/item?" + query))

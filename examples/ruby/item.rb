@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/vinted/item")
-uri.query = URI.encode_www_form('query' => 'https://www.vinted.com/items/9437210920-purple-prom-dress')
+uri.query = URI.encode_www_form('query' => 'https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

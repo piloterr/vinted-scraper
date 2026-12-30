@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node item.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.vinted.com/items/9437210920-purple-prom-dress",
+  "query": "https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/vinted/item?${params}`, {

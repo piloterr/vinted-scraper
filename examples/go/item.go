@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://www.vinted.com/items/9437210920-purple-prom-dress")
+	params.Set("query", "https://www.vinted.fr/items/11248865363-blouson-vintage-motif-chevrons")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/vinted/item?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))
